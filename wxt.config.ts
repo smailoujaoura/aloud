@@ -61,11 +61,15 @@ export default defineConfig({
     ...(browser === 'chrome' && process.env.ALOUD_TEST_BUILD === '1' ? { key: TEST_BUILD_KEY } : {}),
     // "Reader" since 1.0.3: "text to speech reader" is how the stores are searched. AMO allows 50
     // characters, Chrome 75; this is 45.
-    name: 'Aloud: Natural Text to Speech Reader, Offline',
+    // Apple's upload refuses a Safari extension whose name is over 40 characters, or its
+    // description over 112: Safari gets shorter ones.
+    name: browser === 'safari' ? 'Aloud: Text to Speech Reader, Offline' : 'Aloud: Natural Text to Speech Reader, Offline',
     short_name: 'Aloud',
     description:
-      // The Chrome Web Store refuses an upload whose description is over 132 characters.
-      'Reads any article or PDF aloud in a natural neural voice that runs on your device. Offline and private, it highlights every word.',
+      browser === 'safari'
+        ? 'Reads any article or PDF aloud in a natural voice that runs on your device, offline and private.'
+        : // The Chrome Web Store refuses an upload whose description is over 132 characters.
+          'Reads any article or PDF aloud in a natural neural voice that runs on your device. Offline and private, it highlights every word.',
 
     // No "tabs": it shows users "Read your browsing history" at install, for one convenience —
     // reusing a tab already open on a note's page. activeTab covers every page the user acts on.
