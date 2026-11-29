@@ -16,7 +16,7 @@ No account, no cloud, nothing sent anywhere: once a voice is downloaded, it work
 
 - **Reads the article, not the page.** Menus, ads and buttons are left out. It reads what you can
   see, and follows along with a highlight on the sentence and the word being spoken.
-- **Natural voices, on your device.** Four families of neural voices in up to 49 languages. A page
+- **Natural voices, on your device.** 324 voices from four families of neural models, in 52 languages. A page
   in two languages is read by two voices, each in its own.
 - **PDFs too,** shown as real pages, with the sentence highlighted on the page itself. You can
   mark them up and save the marks into the file.
