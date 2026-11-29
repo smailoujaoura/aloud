@@ -20,6 +20,17 @@
 - [Text to speech that keeps reading when the internet stops](https://aloud.souj.dev/offline-text-to-speech.html): Read web pages and PDFs aloud with no internet connection. Aloud’s natural voices run on your own device: download a voice once, then listen offline, free.
 - [An open-source text to speech extension, natural voices included](https://aloud.souj.dev/open-source-text-to-speech.html): Aloud is a free, open-source text to speech extension (GPL-3.0) whose neural voices run on your device. Read the code, build it yourself, no account.
 
+## Listen to
+
+- [Listen to fan fiction on AO3, like an audiobook](https://aloud.souj.dev/listen-to-ao3.html): Turn any AO3 work into an audiobook: natural voices, no word limit, picks up where you stopped, MP3 for the road. Free, private and offline, in your browser.
+- [Listen to your Canvas course readings](https://aloud.souj.dev/listen-to-canvas.html): Listen to Canvas pages, assignments and PDF readings in a natural voice, free. Aloud highlights each sentence, keeps your notes and works offline.
+- [Listen to ChatGPT, Claude and Gemini answers](https://aloud.souj.dev/listen-to-chatgpt-and-claude.html): Listen to long AI answers from ChatGPT, Claude or Gemini in a natural voice that runs on your device. Select, press Alt+L, and follow each word. Free.
+- [Listen to Medium stories in a natural voice](https://aloud.souj.dev/listen-to-medium.html): Hear any Medium story read aloud in a natural voice, without the buttons and recommendations. Free, no account, up to 4×, and queue stories for later.
+- [Listen to research papers, on the real page](https://aloud.souj.dev/listen-to-research-papers.html): Listen to research papers in a natural voice: two-column PDFs shown as real pages, each sentence highlighted in place, notes saved into the file. Free.
+- [Listen to any Substack post](https://aloud.souj.dev/listen-to-substack.html): Hear any Substack post or newsletter read aloud in a natural voice, without subscribe boxes and footnote numbers. Free, private, up to 4×, MP3 export.
+- [Listen to Wikipedia, without the “[12]”](https://aloud.souj.dev/listen-to-wikipedia.html): Hear any Wikipedia article read aloud, without the “[12]” citation markers or “edit” links. Natural voices in 52 languages, free, offline, in your browser.
+- [Read any PDF aloud, on the real page](https://aloud.souj.dev/read-pdf-aloud.html): Listen to any PDF in a natural voice, free. Aloud shows the real pages, highlights each sentence in place, saves your marks into the file, and works offline.
+
 ## Comparisons
 
 - [A free alternative to ElevenReader, in your browser](https://aloud.souj.dev/elevenreader-alternative.html): A free ElevenReader alternative for the browser: Aloud reads web pages and PDFs aloud on your device, with no monthly hours, no account, and offline.

@@ -29,7 +29,7 @@ for (const f of readdirSync(pagesDir).filter((f) => f.endsWith('.mjs')).sort()) 
   if (page.description.length > 160) console.warn(`[site] ${f}: description is ${page.description.length} characters; keep it under 160`);
   pages.push(page);
 }
-const KINDS = { guide: 'Guides', compare: 'Compare' };
+const KINDS = { guide: 'Guides', listen: 'Listen to', compare: 'Compare' };
 const bySlug = Object.fromEntries(pages.map((p) => [p.slug, p]));
 const dateText = (iso) => new Date(iso + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 
@@ -98,6 +98,7 @@ function footerNav() {
   const of = (kind) => pages.filter((p) => p.kind === kind).map((p) => [p.slug + '.html', p.nav]);
   return `<nav class="foot-links" aria-label="More about Aloud">
         ${block('Guides', [...of('guide'), ['guides.html', 'All guides']])}
+        ${block('Listen to', of('listen'))}
         ${block('Compare', of('compare'))}
         ${block('Aloud', [['tour.html', 'The tour'], ['built.html', 'How it’s built'], ['gpu.html', 'Using your graphics card'], ['server.html', 'Your own speech server'], ['privacy.html', 'Privacy policy'], ['feedback.html', 'Feedback and bugs'], [SOURCE, 'Source code']])}
       </nav>`;
@@ -299,6 +300,7 @@ ${header()}
     </div></div>
   </section>
   ${group('guide', 'Guides', 'Listening to the web and to PDFs, on any computer and on Android.')}
+  ${group('listen', 'Listen to…', 'Wikipedia, fan fiction, newsletters, AI answers, course readings and PDFs, read aloud.')}
   ${group('compare', 'Compare', 'Honest comparisons, with what the others do better.')}
   ${install()}
 </main>
@@ -365,6 +367,10 @@ ${line('server.html', 'Your own speech server', 'connecting a self-hosted TTS se
 ## Guides
 
 ${pages.filter((p) => p.kind === 'guide').map((p) => line(`${p.slug}.html`, p.h1, p.description)).join('\n')}
+
+## Listen to
+
+${pages.filter((p) => p.kind === 'listen').map((p) => line(`${p.slug}.html`, p.h1, p.description)).join('\n')}
 
 ## Comparisons
 
