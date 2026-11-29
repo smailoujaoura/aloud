@@ -1,0 +1,29 @@
+# Aloud: Natural Text to Speech
+
+> A free, open-source browser extension (Firefox, Firefox for Android, Chrome, Edge, Brave, Opera) that reads any web page or PDF aloud in a natural neural voice running on the user's own device: 324 voices in 52 languages from four engines (Phonon, Supertonic 3, Kokoro-82M, Piper). No account, no word limit, works offline after a voice downloads once; highlights the sentence and the word being read. GPL-3.0-or-later.
+
+## Pages
+
+- [Home](https://aloud.souj.dev/): what Aloud is, voices, languages, notes, video speed, install links
+- [The tour](https://aloud.souj.dev/tour.html): every feature, step by step: reading, voices, two-language pages, notes, the Library, privacy
+- [Guides](https://aloud.souj.dev/guides.html): all guides and comparisons
+- [Privacy policy](https://aloud.souj.dev/privacy.html): there is no Aloud server; what ever touches the network
+- [Using your graphics card](https://aloud.souj.dev/gpu.html): WebGPU for Kokoro and Supertonic, per browser
+- [Your own speech server](https://aloud.souj.dev/server.html): connecting a self-hosted TTS server
+
+## Guides
+
+- [A page in two languages, read in two voices](https://aloud.souj.dev/bilingual-text-to-speech.html): Aloud works out the language of every paragraph and reads each in a voice that speaks it: Italian in an Italian voice, English in an English one, on one page.
+- [Listen to web pages on Android, in Firefox](https://aloud.souj.dev/firefox-android-text-to-speech.html): Listen to web pages on your Android phone with Firefox: Aloud reads articles aloud in a natural voice that runs on the phone, offline and free, no account.
+- [Make Firefox read any page aloud, in a natural voice](https://aloud.souj.dev/firefox-text-to-speech.html): Make Firefox read any page or PDF aloud in a natural voice. Aloud adds neural voices, word highlighting and speeds up to 4× to Firefox, offline and free.
+- [Free text to speech, with no word limit](https://aloud.souj.dev/free-text-to-speech-no-word-limit.html): Free text to speech with no word limit and no account. Aloud’s natural voices run on your device, so listening costs nothing, however much you read.
+- [Text to speech that keeps reading when the internet stops](https://aloud.souj.dev/offline-text-to-speech.html): Read web pages and PDFs aloud with no internet connection. Aloud’s natural voices run on your own device: download a voice once, then listen offline, free.
+- [An open-source text to speech extension, natural voices included](https://aloud.souj.dev/open-source-text-to-speech.html): Aloud is a free, open-source text to speech extension (GPL-3.0) whose neural voices run on your device. Read the code, build it yourself, no account.
+
+## Comparisons
+
+
+
+## Source
+
+- [GitHub](https://github.com/smailoujaoura/aloud): source code, issues, build instructions
