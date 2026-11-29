@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400..800;1,7..72,400..600&family=IBM+Plex+Mono:wght@400;500&display=swap">
-<link rel="stylesheet" href="assets/site.css?v=2b4e850f">
+<link rel="stylesheet" href="assets/site.css?v=0fd1b257">
 <style>
 /* ---------- the home page: voices by language, the best features at a glance ---------- */
 .tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 0 auto 28px; }
@@ -240,12 +240,67 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; }
    },
    "downloadUrl": [
     "https://chromewebstore.google.com/detail/ilnojbdjpnnlkjbmldpgbgckkkifheeo",
-    "https://addons.mozilla.org/firefox/addon/aloud-natural-text-to-speech/"
+    "https://addons.mozilla.org/firefox/addon/aloud-natural-text-to-speech/",
+    "https://addons.mozilla.org/android/addon/aloud-natural-text-to-speech/"
    ],
    "sameAs": [
     "https://github.com/smailoujaoura/aloud",
     "https://chromewebstore.google.com/detail/ilnojbdjpnnlkjbmldpgbgckkkifheeo",
     "https://addons.mozilla.org/firefox/addon/aloud-natural-text-to-speech/"
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://aloud.souj.dev/#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Is Aloud really free?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. All 324 voices and every feature are free, with no account, no word limit and no ads. Aloud is free software, under the GPL."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Does it work offline?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. The voices run on your device, so once a voice has downloaded (about 100 MB for the default one), Aloud reads pages you have open, your PDFs and the articles you queued with no connection at all."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Which browsers does it work in?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Firefox on Windows, Mac and Linux, Firefox for Android, and Chrome, Edge, Brave and Opera from the Chrome Web Store. A Safari version for Mac, iPhone and iPad is in the works."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is what I read sent anywhere?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. There is no Aloud server: the speech is made in your browser, and your notes and history stay there. Aloud only goes online to download a voice, to fetch a page you asked it to read, or to sync through a Dropbox you connected yourself."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can it read PDFs aloud?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. PDFs open as real pages, with the sentence highlighted where it sits on the page. You can mark them up and save the marks into the file, or save the whole PDF as an MP3."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How is it different from cloud readers?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most natural-sounding readers make their voices on their own servers, so they need an account, count your words, keep the best voices for subscribers and stop working offline. Aloud makes them on your device, so it does none of that."
+     }
+    }
    ]
   }
  ]
@@ -275,6 +330,7 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; }
   <div class="wrap hero">
     <div class="hero-grid">
       <div class="hero-copy">
+        <p class="eyebrow">Free text to speech for Firefox and Chrome</p>
         <h1>Your reading, <em>read aloud.</em></h1>
         <p class="lede">Open an article or a PDF, press play, and a natural voice reads it to you while every word lights up on the page. It all happens in your browser: offline, private, free.</p>
         <div class="ctas">
@@ -475,6 +531,21 @@ footer nav { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; }
           <button type="button" data-key="x"><kbd>X</kbd> forward</button>
         </div>
         <p class="film-cast" id="film-cast"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="g-faq" id="questions">
+    <div class="wrap">
+      <div class="head center"><p class="eyebrow">Questions</p><h2>Free text to speech, answered.</h2></div>
+      <div class="g-col home-faq">
+      <details><summary><h3>Is Aloud really free?</h3></summary><div>Yes. All 324 voices and every feature are free, with no account, no word limit and no ads. Aloud is free software, under the GPL.</div></details>
+      <details><summary><h3>Does it work offline?</h3></summary><div>Yes. The voices run on your device, so once a voice has downloaded (about 100 MB for the default one), Aloud reads pages you have open, your PDFs and the articles you queued with no connection at all.</div></details>
+      <details><summary><h3>Which browsers does it work in?</h3></summary><div>Firefox on Windows, Mac and Linux, Firefox for Android, and Chrome, Edge, Brave and Opera from the Chrome Web Store. A Safari version for Mac, iPhone and iPad is in the works.</div></details>
+      <details><summary><h3>Is what I read sent anywhere?</h3></summary><div>No. There is no Aloud server: the speech is made in your browser, and your notes and history stay there. Aloud only goes online to download a voice, to fetch a page you asked it to read, or to sync through a Dropbox you connected yourself.</div></details>
+      <details><summary><h3>Can it read PDFs aloud?</h3></summary><div>Yes. PDFs open as real pages, with the sentence highlighted where it sits on the page. You can mark them up and save the marks into the file, or save the whole PDF as an MP3.</div></details>
+      <details><summary><h3>How is it different from cloud readers?</h3></summary><div>Most natural-sounding readers make their voices on their own servers, so they need an account, count your words, keep the best voices for subscribers and stop working offline. Aloud makes them on your device, so it does none of that.</div></details>
+      <p class="g-meta">More in the <a href="guides.html">guides</a>.</p>
       </div>
     </div>
   </section>
