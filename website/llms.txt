@@ -22,7 +22,10 @@
 
 ## Comparisons
 
-
+- [A free alternative to ElevenReader, in your browser](https://aloud.souj.dev/elevenreader-alternative.html): A free ElevenReader alternative for the browser: Aloud reads web pages and PDFs aloud on your device, with no monthly hours, no account, and offline.
+- [A free alternative to NaturalReader](https://aloud.souj.dev/naturalreader-alternative.html): A free NaturalReader alternative for the browser: Aloud’s natural voices run on your device, with no daily limit, no account and free MP3 export.
+- [An alternative to the Read Aloud extension](https://aloud.souj.dev/read-aloud-alternative.html): Looking for an alternative to the Read Aloud extension? Aloud adds natural on-device voices, PDFs as real pages, notes, MP3 export and resume, free.
+- [A free alternative to Speechify, for reading the web](https://aloud.souj.dev/speechify-alternative.html): A free Speechify alternative: Aloud reads web pages and PDFs in natural voices that run on your device. No subscription, no word limit, works offline.
 
 ## Source
 

@@ -239,6 +239,15 @@ function render(page) {
     </div></div>
   </section>`
     : '';
+  const sources = page.sources?.length
+    ? `  <section class="g-sec g-sources">
+    <div class="wrap"><div class="g-col">
+      <h2>Where these facts come from</h2>
+      <p>${page.sourcesNote ?? ''}</p>
+      <ol>${page.sources.map(([label, url]) => `<li><a href="${url}" rel="nofollow noopener">${label}</a></li>`).join('')}</ol>
+    </div></div>
+  </section>`
+    : '';
   return `${head({ title: page.title, description: page.description, path, jsonld: jsonld(page, path) })}
 ${header()}
 <main class="guide">
@@ -258,6 +267,7 @@ ${header()}
   </section>
 ${sections}
 ${faq}
+${sources}
   ${install(page.installHeading)}
   ${related(page)}
 </main>

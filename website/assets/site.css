@@ -641,3 +641,7 @@ footer nav.foot-links { display: grid; grid-template-columns: repeat(3, minmax(0
 .g-card span { color: var(--ink-muted); font-size: 0.92rem; line-height: 1.5; }
 .g-card .g-kind { font: 500 0.7rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--amber); }
 .home-faq { margin-inline: auto; }
+.g-sources h2 { font-size: clamp(1.2rem, 2.2vw, 1.45rem); }
+.g-sources p, .g-sources ol { font-size: 0.9rem; color: var(--ink-faint); line-height: 1.6; }
+.g-sources ol { margin: 0; padding-left: 1.3em; display: grid; gap: 4px; }
+.g-sources a { overflow-wrap: anywhere; }
