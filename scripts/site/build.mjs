@@ -8,7 +8,7 @@
 //   and these), so a new guide is linked from everywhere at once.
 // - website/sitemap.xml (every page, with the date each one last changed in git or, for a page
 //   being written, today) and website/llms.txt (the pages, described, for AI search).
-// Then run `node scripts/stamp-website.mjs`, as before every deploy.
+// It ends by running scripts/stamp-website.mjs, so the pages are ready to deploy.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, writeFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
@@ -367,4 +367,6 @@ ${pages.filter((p) => p.kind === 'compare').map((p) => line(`${p.slug}.html`, p.
 );
 
 console.log(`[site] ${written.length} pages, sitemap of ${urls.length}, llms.txt`);
+// The pages were written without asset versions: give them theirs, as before every deploy.
+execFileSync(process.execPath, [join(root, 'scripts/stamp-website.mjs')], { stdio: 'inherit' });
 if (!existsSync(join(site, 'assets/site.css'))) throw new Error('website/assets/site.css is missing');
