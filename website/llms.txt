@@ -17,8 +17,17 @@
 - [Listen to web pages on Android, in Firefox](https://aloud.souj.dev/firefox-android-text-to-speech.html): Listen to web pages on your Android phone with Firefox: Aloud reads articles aloud in a natural voice that runs on the phone, offline and free, no account.
 - [Make Firefox read any page aloud, in a natural voice](https://aloud.souj.dev/firefox-text-to-speech.html): Make Firefox read any page or PDF aloud in a natural voice. Aloud adds neural voices, word highlighting and speeds up to 4× to Firefox, offline and free.
 - [Free text to speech, with no word limit](https://aloud.souj.dev/free-text-to-speech-no-word-limit.html): Free text to speech with no word limit and no account. Aloud’s natural voices run on your device, so listening costs nothing, however much you read.
+- [Kokoro text to speech, right in your browser](https://aloud.souj.dev/kokoro-tts-in-the-browser.html): Run Kokoro-82M text to speech in Firefox or Chrome with no Python, no server and no setup. 41 Kokoro voices read any web page or PDF, offline, on WebGPU.
 - [Text to speech that keeps reading when the internet stops](https://aloud.souj.dev/offline-text-to-speech.html): Read web pages and PDFs aloud with no internet connection. Aloud’s natural voices run on your own device: download a voice once, then listen offline, free.
 - [An open-source text to speech extension, natural voices included](https://aloud.souj.dev/open-source-text-to-speech.html): Aloud is a free, open-source text to speech extension (GPL-3.0) whose neural voices run on your device. Read the code, build it yourself, no account.
+- [Piper text to speech, right in your browser](https://aloud.souj.dev/piper-tts-in-the-browser.html): Run Piper text to speech in Firefox or Chrome, on a computer or phone, with no install. 171 Piper voices in 49 languages read any page or PDF, offline.
+- [Proofread by listening to your writing](https://aloud.souj.dev/proofread-by-listening.html): Hear your own writing read aloud to catch missing words, repeats and clumsy sentences your eyes skip. Free, private: your draft never leaves your computer.
+- [Save any article or PDF as an MP3](https://aloud.souj.dev/save-article-as-mp3.html): Turn a web article or PDF into an MP3 in a natural voice, at your speed, free and with no word limit. Made on your computer, nothing uploaded.
+- [Text to speech for ADHD: read with your ears too](https://aloud.souj.dev/text-to-speech-for-adhd.html): For readers with ADHD: hear long articles and PDFs read aloud while each word lights up, at up to 4×. Free, no account, and it remembers where you stopped.
+- [Free text to speech for dyslexia](https://aloud.souj.dev/text-to-speech-for-dyslexia.html): Free text to speech for dyslexic readers: hear any web page or PDF in a natural voice while each word is highlighted. No subscription, no account, no limit.
+- [Learn a language by listening to the real web](https://aloud.souj.dev/text-to-speech-language-learning.html): Hear real articles in the language you’re learning, in natural voices, word by word. 324 voices in 52 languages, slow it down, hear one word. Free.
+- [Natural text to speech on Linux, at last](https://aloud.souj.dev/text-to-speech-linux.html): Tired of robotic eSpeak voices on Linux? Aloud adds 324 natural neural voices to Firefox and Chrome on Linux, with nothing to install or configure.
+- [Speed up any video, YouTube Shorts included](https://aloud.souj.dev/video-speed-control.html): Speed up or slow down any video or audio on the web, from 0.25× to 5×, YouTube Shorts included. Keyboard keys, a button on the video, remembered per site.
 
 ## Listen to
 
@@ -34,9 +43,11 @@
 ## Comparisons
 
 - [A free alternative to ElevenReader, in your browser](https://aloud.souj.dev/elevenreader-alternative.html): A free ElevenReader alternative for the browser: Aloud reads web pages and PDFs aloud on your device, with no monthly hours, no account, and offline.
+- [Is Speechify free?](https://aloud.souj.dev/is-speechify-free.html): Speechify’s free plan has basic voices and a 1.5× top speed; natural voices are Premium, $139 a year. What’s free, what isn’t, and a free alternative.
 - [A free alternative to NaturalReader](https://aloud.souj.dev/naturalreader-alternative.html): A free NaturalReader alternative for the browser: Aloud’s natural voices run on your device, with no daily limit, no account and free MP3 export.
 - [An alternative to the Read Aloud extension](https://aloud.souj.dev/read-aloud-alternative.html): Looking for an alternative to the Read Aloud extension? Aloud adds natural on-device voices, PDFs as real pages, notes, MP3 export and resume, free.
 - [A free alternative to Speechify, for reading the web](https://aloud.souj.dev/speechify-alternative.html): A free Speechify alternative: Aloud reads web pages and PDFs in natural voices that run on your device. No subscription, no word limit, works offline.
+- [Is there Speechify for Firefox?](https://aloud.souj.dev/speechify-for-firefox.html): Speechify has no Firefox add-on, by its own account. Here is how to get natural text to speech in Firefox anyway, on a computer and on Android, free.
 
 ## Source
 

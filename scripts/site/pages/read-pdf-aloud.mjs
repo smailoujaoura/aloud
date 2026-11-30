@@ -46,7 +46,7 @@ export default {
     ['Can it read scanned PDFs?', 'It reads PDFs that contain text, including scans that carry a text layer. It does not recognise text in images (OCR).'],
     ['Does it read PDFs offline?', 'Yes. Once a voice has downloaded, a PDF on your computer is read without a connection.'],
     ['Can it read a PDF in another language?', `Yes. Aloud has voices in ${FACTS.languages} languages, and a document that mixes two is read by two voices, each in its own language.`],
-    ['Does it work on a phone?', 'In Firefox for Android, yes. Open the PDF and tap Aloud in the menu.'],
+    ['Does it work on a phone?', 'In Firefox for Android, yes: open the PDF, then Firefox’s menu (⋮) → Extensions → Aloud.'],
   ],
   related: ['listen-to-research-papers', 'listen-to-canvas', 'offline-text-to-speech'],
 };

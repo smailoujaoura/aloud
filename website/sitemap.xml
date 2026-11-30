@@ -1,14 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://aloud.souj.dev/</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aloud.souj.dev/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://aloud.souj.dev/bilingual-text-to-speech.html</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://aloud.souj.dev/built.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aloud.souj.dev/built.html</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://aloud.souj.dev/elevenreader-alternative.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/firefox-android-text-to-speech.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/firefox-text-to-speech.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/free-text-to-speech-no-word-limit.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/gpu.html</loc><lastmod>2026-11-23</lastmod></url>
-  <url><loc>https://aloud.souj.dev/guides.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aloud.souj.dev/guides.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://aloud.souj.dev/is-speechify-free.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aloud.souj.dev/kokoro-tts-in-the-browser.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aloud.souj.dev/listen-to-ao3.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/listen-to-canvas.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/listen-to-chatgpt-and-claude.html</loc><lastmod>2026-11-29</lastmod></url>
@@ -19,10 +21,19 @@
   <url><loc>https://aloud.souj.dev/naturalreader-alternative.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/offline-text-to-speech.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/open-source-text-to-speech.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aloud.souj.dev/piper-tts-in-the-browser.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aloud.souj.dev/privacy.html</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://aloud.souj.dev/proofread-by-listening.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aloud.souj.dev/read-aloud-alternative.html</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://aloud.souj.dev/read-pdf-aloud.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aloud.souj.dev/save-article-as-mp3.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://aloud.souj.dev/server.html</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://aloud.souj.dev/speechify-alternative.html</loc><lastmod>2026-11-29</lastmod></url>
-  <url><loc>https://aloud.souj.dev/tour.html</loc><lastmod>2026-11-29</lastmod></url>
+  <url><loc>https://aloud.souj.dev/speechify-for-firefox.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aloud.souj.dev/text-to-speech-for-adhd.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aloud.souj.dev/text-to-speech-for-dyslexia.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aloud.souj.dev/text-to-speech-language-learning.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aloud.souj.dev/text-to-speech-linux.html</loc><lastmod>2026-12-01</lastmod></url>
+  <url><loc>https://aloud.souj.dev/tour.html</loc><lastmod>2026-11-30</lastmod></url>
+  <url><loc>https://aloud.souj.dev/video-speed-control.html</loc><lastmod>2026-12-01</lastmod></url>
 </urlset>
